@@ -1,5 +1,5 @@
 // Exportar PDF: monta a mesma ficha A4 da impressão e gera um arquivo .pdf.
-// Cada bloco da ficha (cabeçalho, seções, assinaturas) vira uma imagem e é colocado
+// Cada bloco da ficha (cabeçalho e seções) vira uma imagem e é colocado
 // página a página, sem cortar uma seção no meio, como na impressão.
 import { buildPrintBody, PRINT_CSS } from './print.js';
 import { isNative, isTauri } from './platform.js';

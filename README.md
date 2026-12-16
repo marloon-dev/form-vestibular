@@ -56,7 +56,7 @@ As fichas ficam no **Google Drive da própria profissional** e saem prontas em *
 <td width="33%" valign="top"><h3>☁️ Seus dados, seu Drive</h3>Sem servidor e sem mensalidade: cada ficha é um arquivo na pasta “Form Vestibular” do seu Google Drive.</td>
 </tr>
 <tr>
-<td valign="top"><h3>🖨️ Imprima ou envie em PDF</h3>Cada ficha sai em A4, com as 13 seções numeradas e os campos de assinatura, no papel ou em PDF.</td>
+<td valign="top"><h3>🖨️ Imprima ou envie em PDF</h3>Cada ficha sai em A4, com as 13 seções numeradas, no papel ou em PDF.</td>
 <td valign="top"><h3>📶 Funciona sem internet</h3>O rascunho fica no aparelho e sobe para o Drive sozinho quando a conexão volta.</td>
 <td valign="top"><h3>🌍 Qualquer aparelho e idioma</h3>Comece no celular e termine no computador, em 30 idiomas, do português ao japonês, inclusive árabe e hebraico.</td>
 </tr>
@@ -119,7 +119,7 @@ Quem já usa o app recebe as versões novas sem procurar nada:
 
 As atualizações do computador são **assinadas** com a chave do projeto: o app recusa qualquer pacote que não tenha vindo daqui. As fichas ficam no Google Drive e não são afetadas.
 
-<p align="center"><img src="public/lancamento/img/ficha-pdf.webp" alt="As duas páginas da ficha em PDF: dados pessoais, queixa, antecedentes, sintomas e equilíbrio na primeira; avaliação vestibular, cervical, funcional, diagnóstico, plano, objetivos e assinaturas na segunda"></p>
+<p align="center"><img src="public/lancamento/img/ficha-pdf.webp" alt="As duas páginas da ficha em PDF: dados pessoais, queixa, antecedentes, sintomas e equilíbrio na primeira; avaliação vestibular, cervical, funcional, diagnóstico, plano e objetivos na segunda"></p>
 
 ## Funcionalidades
 
@@ -132,7 +132,7 @@ As atualizações do computador são **assinadas** com a chave do projeto: o app
 - **Salvamento automático no Drive**, com indicador: *Salvando…*, *Salvo no Google Drive* ou *Sem conexão — salvo neste dispositivo*.
 - **Funciona sem internet**: o rascunho fica no aparelho e sobe para o Drive quando a conexão volta.
 - **Sair apaga os dados do aparelho**, depois de enviar ao Drive o que estiver pendente. Se algo não chegou ao Drive, o app avisa antes.
-- **Exportar PDF** da ficha pronta em A4, com assinaturas e número das páginas: no computador abre o *Salvar como*, no celular abre o *Compartilhar* (Drive, Arquivos, WhatsApp, e-mail). O arquivo leva o nome do paciente e a data.
+- **Exportar PDF** da ficha pronta em A4, com número das páginas: no computador abre o *Salvar como*, no celular abre o *Compartilhar* (Drive, Arquivos, WhatsApp, e-mail). O arquivo leva o nome do paciente e a data.
 - **Idioma do app** em *Conta → Idioma*: muda a tela, a impressão e o PDF na hora.
 </details>
 

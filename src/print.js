@@ -19,8 +19,6 @@ export const PRINT_CSS = `
 .p-sec h2{font-size:10pt;color:#fff;background:#3b1a2a;padding:3px 8px;margin:0 0 5px;border-radius:3px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .p-sec h2{display:flex;justify-content:space-between;align-items:baseline}.p-who{font-size:8pt;font-weight:500;opacity:.85}
 .p-sec h3{font-size:9pt;margin:6px 0 3px;color:#9e2f4f}
-.p-sign{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:26px;break-inside:avoid}
-.p-sign div{border-top:1px solid #1d2b36;padding-top:3px;font-size:8pt;text-align:center;color:#51626f}
 .p-qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 16px}.p-qa div{display:flex;gap:6px;padding:2px 0;border-bottom:1px dotted #d9cfd3;break-inside:avoid}.p-qa span{color:#6b5a61;flex:0 0 42%}.p-qa b{font-weight:600;white-space:pre-wrap;overflow-wrap:anywhere}.p-qa .p-wide{grid-column:1/-1}.p-empty{color:#8a7a80;font-size:8.5pt}
 .p-foot{margin-top:12px;font-size:7pt;color:#7a8892;text-align:center}
 `;
@@ -66,7 +64,6 @@ export function buildPrintBody(state) {
   </section>
   ${blocks.map((b) => `<section class="p-sec"><h2>${esc(t(`sections.${b.section}`))}${who}</h2>${qaRows(state, b.fields)}</section>`).join('\n  ')}
 
-  <div class="p-sign"><div>${L('signPro')}</div><div>${L('signPatient')}</div></div>
   <div class="p-foot">${L('footer', { app: APP_NAME })}</div>
 </article>`;
 }
