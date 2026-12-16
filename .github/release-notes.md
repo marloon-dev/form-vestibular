@@ -2,10 +2,10 @@
 
 Ficha de avaliação fisioterapêutica em reabilitação vestibular. As fichas ficam no **seu Google Drive**; o app não tem servidor.
 
-### Novidades da 1.0.1
-- **Ícone novo:** o labirinto do ouvido interno, com os três canais semicirculares, a cóclea em espiral e as setas de movimento, nas cores do app. Muda no celular, no computador e no navegador.
-
-A 1.0.0 trouxe a ficha em 9 etapas com as 13 seções da avaliação vestibular, impressão em A4, PDF e 30 idiomas.
+### Novidades da 1.0.2
+- **Contato com código do país:** escolha o código de qualquer país do mundo, com a bandeira. Vem preenchido com Portugal (+351), e a ficha mostra o número completo, como +351 912 345 678.
+- **Ficha sem assinaturas:** a ficha impressa e o PDF não trazem mais os campos de assinatura do profissional e do utente.
+- **Ícone novo** (desde a 1.0.1): o labirinto do ouvido interno, nas cores do app.
 
 ### Qual baixar
 | Aparelho | Arquivo |

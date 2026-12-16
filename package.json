@@ -1,6 +1,6 @@
 {
   "name": "form-vestibular",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "type": "module",
   "description": "Form Vestibular — ficha de avaliação em reabilitação vestibular, com as fichas salvas no Google Drive da profissional",
