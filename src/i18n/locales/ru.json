@@ -310,6 +310,7 @@
     "sex": "Пол",
     "profession": "Профессия",
     "contact": "Контакты",
+    "contactCountry": "Код страны",
     "complaint": "Основная жалоба",
     "onset": "Начало",
     "frequency": "Частота",

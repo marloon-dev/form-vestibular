@@ -304,6 +304,7 @@
     "sex": "Cinsiyet",
     "profession": "Meslek",
     "contact": "İletişim",
+    "contactCountry": "Ülke kodu",
     "complaint": "Ana şikâyet",
     "onset": "Başlangıç",
     "frequency": "Sıklık",

@@ -310,6 +310,7 @@
     "sex": "Płeć",
     "profession": "Zawód",
     "contact": "Kontakt",
+    "contactCountry": "Numer kierunkowy kraju",
     "complaint": "Główna dolegliwość",
     "onset": "Początek",
     "frequency": "Częstość",

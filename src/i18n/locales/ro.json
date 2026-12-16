@@ -307,6 +307,7 @@
     "sex": "Sex",
     "profession": "Profesie",
     "contact": "Contact",
+    "contactCountry": "Prefixul țării",
     "complaint": "Acuza principală",
     "onset": "Debut",
     "frequency": "Frecvență",

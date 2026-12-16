@@ -304,6 +304,7 @@
     "sex": "Sesso",
     "profession": "Professione",
     "contact": "Contatto",
+    "contactCountry": "Prefisso internazionale",
     "complaint": "Disturbo principale",
     "onset": "Esordio",
     "frequency": "Frequenza",

@@ -304,6 +304,7 @@
     "sex": "Sukupuoli",
     "profession": "Ammatti",
     "contact": "Yhteystiedot",
+    "contactCountry": "Maatunnus",
     "complaint": "Pääoire",
     "onset": "Alku",
     "frequency": "Toistuvuus",

@@ -304,6 +304,7 @@
     "sex": "Køn",
     "profession": "Erhverv",
     "contact": "Kontakt",
+    "contactCountry": "Landekode",
     "complaint": "Hovedklage",
     "onset": "Debut",
     "frequency": "Hyppighed",

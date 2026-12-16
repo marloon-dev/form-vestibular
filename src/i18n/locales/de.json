@@ -304,6 +304,7 @@
     "sex": "Geschlecht",
     "profession": "Beruf",
     "contact": "Kontakt",
+    "contactCountry": "Ländervorwahl",
     "complaint": "Hauptbeschwerde",
     "onset": "Beginn",
     "frequency": "Häufigkeit",

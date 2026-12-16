@@ -304,6 +304,7 @@
     "sex": "Kön",
     "profession": "Yrke",
     "contact": "Kontakt",
+    "contactCountry": "Landsnummer",
     "complaint": "Huvudbesvär",
     "onset": "Debut",
     "frequency": "Frekvens",

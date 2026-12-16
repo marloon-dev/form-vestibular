@@ -3,6 +3,7 @@
 import { APP_NAME, STAGES, fieldLabel, answerText } from './core.js';
 import { isNative, isTauri } from './platform.js';
 import { t, formatDate, getLanguage, languageInfo } from './i18n/index.js';
+import { phoneText } from './countries.js';
 
 const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const brDate = (iso) => formatDate(iso);
@@ -58,7 +59,7 @@ export function buildPrintBody(state) {
     <div class="p-id">
       <div>${L('patient')}<b>${esc(id.name || '—')}</b></div><div>${L('age')}<b>${esc(age)}</b></div><div>${L('evalDate')}<b>${esc(brDate(id.date))}</b></div>
       <div>${esc(t('fields.birthDate'))}<b>${esc(id.birthDate ? brDate(id.birthDate) : '—')}</b></div><div>${esc(t('fields.sex'))}<b>${esc(sex)}</b></div><div>${esc(t('fields.profession'))}<b>${esc(id.profession || '—')}</b></div>
-      <div style="grid-column:1/-1">${esc(t('fields.contact'))}<b>${esc(id.contact || '—')}</b></div>
+      <div style="grid-column:1/-1">${esc(t('fields.contact'))}<b>${esc(phoneText(id.contactCountry, id.contact) || '—')}</b></div>
       <div style="grid-column:1/-1">${L('professional')}<b>${esc(id.professional || '—')}</b></div>
     </div>
   </section>

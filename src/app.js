@@ -8,6 +8,7 @@ import * as drive from './drive.js';
 import { printForm } from './print.js';
 import { icon, brandMark, googleLogo } from './ui/icons.js';
 import { confirmDialog, sheet } from './ui/dialog.js';
+import { countryList, flagOf, dialOf, DEFAULT_COUNTRY } from './countries.js';
 
 const app = document.querySelector('#app');
 let view = 'boot'; // boot | login | profile | list | form
@@ -168,6 +169,16 @@ function renderField(f) {
       return `<div class="qfield">${labelEl}<input class="input" type="text" ${common} value="${safe(value)}" placeholder="${safe(placeholder)}"${f.inputmode ? ` inputmode="${f.inputmode}"` : ''}>${help}</div>`;
     case 'date':
       return `<div class="qfield">${labelEl}<input class="input" type="date" ${common} value="${safe(value)}"></div>`;
+    case 'phone': {
+      // Código do país (bandeira + DDI) num seletor nativo, mostrado compacto, e o número ao lado.
+      const iso = getAtPath(state, f.countryPath) || DEFAULT_COUNTRY;
+      const options = countryList(getLanguage()).map((c) => `<option value="${c.iso}"${c.iso === iso ? ' selected' : ''}>${c.flag} ${safe(c.name)} (+${c.dial})</option>`).join('');
+      return `<div class="qfield">${labelEl}<div class="phone-group">
+        <div class="phone-cc"><span class="phone-cc-badge" aria-hidden="true">${flagOf(iso)} +${dialOf(iso)}</span>${icon('chevronDown', 'phone-cc-chevron')}
+          <select class="phone-cc-select" id="${idFor(f.countryPath)}" data-model="${safe(f.countryPath)}" aria-label="${safe(t('fields.contactCountry'))}">${options}</select></div>
+        <input class="input" type="tel" inputmode="tel" ${common} value="${safe(value)}" placeholder="912 345 678">
+      </div></div>`;
+    }
     case 'area':
       return `<div class="qfield">${labelEl}<textarea class="input textarea" rows="3" ${common} placeholder="${safe(placeholder)}">${safe(value)}</textarea></div>`;
     case 'number': {
@@ -676,6 +687,10 @@ app.addEventListener('input', event => {
   // Número: enquanto digita, guarda sem cortar (o limite é aplicado ao sair do campo).
   const value = input.type === 'number' ? (input.value === '' ? '' : Number(input.value)) : input.value;
   setAtPath(state, input.dataset.model, value);
+  if (input.classList.contains('phone-cc-select')) {
+    const badge = input.closest('.phone-cc')?.querySelector('.phone-cc-badge');
+    if (badge) badge.textContent = `${flagOf(value)} +${dialOf(value)}`;
+  }
   if (input.dataset.model === 'identity.name') {
     const name = String(value).trim() || t('form.newAssessment');
     document.querySelectorAll('[data-bind="name"], .appbar-title').forEach(el => { el.textContent = name; });

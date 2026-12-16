@@ -304,6 +304,7 @@
     "sex": "Kjønn",
     "profession": "Yrke",
     "contact": "Kontakt",
+    "contactCountry": "Landskode",
     "complaint": "Hovedplage",
     "onset": "Debut",
     "frequency": "Hyppighet",

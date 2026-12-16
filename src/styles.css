@@ -566,3 +566,13 @@ input[type="number"].input { font-variant-numeric: tabular-nums; }
 .scale-ends { display: flex; justify-content: space-between; max-width: 560px; font-size: var(--fs-xs); color: var(--muted); }
 .summary-empty { font-size: var(--fs-sm); color: var(--muted); }
 .summary--wide { grid-column: 1 / -1; }
+
+/* Telefone: código do país (bandeira + DDI) e número */
+.phone-group { display: flex; gap: var(--s2); align-items: stretch; }
+.phone-group .input { flex: 1; min-width: 0; }
+.phone-cc { position: relative; flex: none; display: flex; align-items: center; gap: 6px; padding: 0 10px 0 12px; min-height: 44px; border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: var(--surface); color: var(--ink); font-weight: 600; font-size: var(--fs-md); white-space: nowrap; }
+.phone-cc:hover { border-color: var(--teal-200); }
+.phone-cc:focus-within { border-color: var(--teal); box-shadow: var(--focus); }
+.phone-cc-badge { font-variant-numeric: tabular-nums; }
+.phone-cc-chevron { width: 16px; height: 16px; color: var(--muted); }
+.phone-cc-select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; font-size: 16px; }

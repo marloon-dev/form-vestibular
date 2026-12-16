@@ -301,6 +301,7 @@
     "sex": "Jenis kelamin",
     "profession": "Pekerjaan",
     "contact": "Kontak",
+    "contactCountry": "Kode negara",
     "complaint": "Keluhan utama",
     "onset": "Onset",
     "frequency": "Frekuensi",

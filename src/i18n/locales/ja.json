@@ -301,6 +301,7 @@
     "sex": "性別",
     "profession": "職業",
     "contact": "連絡先",
+    "contactCountry": "国番号",
     "complaint": "主訴",
     "onset": "発症",
     "frequency": "頻度",

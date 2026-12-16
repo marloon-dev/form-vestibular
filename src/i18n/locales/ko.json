@@ -301,6 +301,7 @@
     "sex": "성별",
     "profession": "직업",
     "contact": "연락처",
+    "contactCountry": "국가 번호",
     "complaint": "주호소",
     "onset": "발병",
     "frequency": "빈도",

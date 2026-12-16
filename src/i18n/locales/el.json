@@ -304,6 +304,7 @@
     "sex": "Φύλο",
     "profession": "Επάγγελμα",
     "contact": "Επικοινωνία",
+    "contactCountry": "Κωδικός χώρας",
     "complaint": "Κύρια ενόχληση",
     "onset": "Έναρξη",
     "frequency": "Συχνότητα",

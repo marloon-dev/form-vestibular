@@ -304,6 +304,7 @@
     "sex": "Sex",
     "profession": "Occupation",
     "contact": "Contact",
+    "contactCountry": "Country code",
     "complaint": "Chief complaint",
     "onset": "Onset",
     "frequency": "Frequency",

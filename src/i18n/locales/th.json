@@ -301,6 +301,7 @@
     "sex": "เพศ",
     "profession": "อาชีพ",
     "contact": "ช่องทางติดต่อ",
+    "contactCountry": "รหัสประเทศ",
     "complaint": "อาการสำคัญ",
     "onset": "การเริ่มมีอาการ",
     "frequency": "ความถี่",

@@ -304,6 +304,7 @@
     "sex": "लिंग",
     "profession": "पेशा",
     "contact": "संपर्क",
+    "contactCountry": "देश कोड",
     "complaint": "मुख्य शिकायत",
     "onset": "शुरुआत",
     "frequency": "आवृत्ति",

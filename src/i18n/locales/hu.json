@@ -304,6 +304,7 @@
     "sex": "Nem",
     "profession": "Foglalkozás",
     "contact": "Elérhetőség",
+    "contactCountry": "Országhívószám",
     "complaint": "Fő panasz",
     "onset": "Kezdet",
     "frequency": "Gyakoriság",

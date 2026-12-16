@@ -1,4 +1,5 @@
 import { t, formatDate, formatNumber } from './i18n/index.js';
+import { DEFAULT_COUNTRY, phoneText } from './countries.js';
 
 export const STORAGE_KEY = 'form-vestibular-draft-v1';
 export const APP_NAME = 'Form Vestibular';
@@ -30,7 +31,7 @@ export const STAGES = [
       num('age', { path: 'identity.age', label: 'patient.age', unit: 'common.yearsUnit', max: 130, inputmode: 'numeric' }),
     ),
     single('sex', ['female', 'male'], { path: 'identity.sex' }),
-    row(text('profession', { path: 'identity.profession' }), text('contact', { path: 'identity.contact', inputmode: 'tel' })),
+    row(text('profession', { path: 'identity.profession' }), { id: 'contact', type: 'phone', path: 'identity.contact', countryPath: 'identity.contactCountry' }),
     row(
       { id: 'date', type: 'date', path: 'identity.date', label: 'patient.date' },
       text('professional', { path: 'identity.professional', label: 'patient.professional', placeholder: 'patient.professionalPlaceholder' }),
@@ -139,7 +140,7 @@ export function createInitialState() {
   return {
     version: 1,
     meta: { id: newId(), driveFileId: '', createdAt: now, updatedAt: now },
-    identity: { name: '', birthDate: '', age: '', sex: '', profession: '', contact: '', date: localToday(), professional: '' },
+    identity: { name: '', birthDate: '', age: '', sex: '', profession: '', contactCountry: DEFAULT_COUNTRY, contact: '', date: localToday(), professional: '' },
     data,
     completedStages: [],
   };
@@ -243,6 +244,7 @@ export function answerText(state, f) {
   if (f.type === 'single') return optionLabel(value);
   if (f.type === 'scale') return `${formatNumber(value)}/${f.max}`;
   if (f.type === 'date') return formatDate(value);
+  if (f.type === 'phone') return phoneText(getAtPath(state, f.countryPath), value);
   if (f.type === 'number') {
     const suffix = fieldSuffix(f);
     return suffix.startsWith('/') ? `${formatNumber(value)}${suffix}` : `${formatNumber(value)} ${suffix}`.trim();

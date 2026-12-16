@@ -304,6 +304,7 @@
     "sex": "Geslacht",
     "profession": "Beroep",
     "contact": "Contact",
+    "contactCountry": "Landcode",
     "complaint": "Hoofdklacht",
     "onset": "Begin",
     "frequency": "Frequentie",

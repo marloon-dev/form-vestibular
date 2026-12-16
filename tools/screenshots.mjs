@@ -29,7 +29,7 @@ function patient(name, birthDate, age, sex, date, fill) {
   return s;
 }
 const full = patient('Mariana Albuquerque', '1961-04-12', 65, 'female', '2026-12-15', (s) => {
-  Object.assign(s.identity, { profession: 'Professora aposentada', contact: '(11) 98765-4321' });
+  Object.assign(s.identity, { profession: 'Professora aposentada', contactCountry: 'PT', contact: '912 345 678' });
   Object.assign(s.data, {
     complaint: ['vertigo', 'imbalance', 'nausea'],
     onset: 'sudden', frequency: 'daily', crisisDuration: ['seconds'],

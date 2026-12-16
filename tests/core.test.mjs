@@ -104,3 +104,17 @@ test('comparação de versões do aviso de atualização', async () => {
   assert.equal(isNewer('v1.0.1', '1.0.0'), true);
   assert.equal(isNewer('v1.0.0', '1.0.0'), false);
 });
+
+test('contato: país padrão Portugal (+351) e número completo na ficha', async () => {
+  const { phoneText, countryList, DIAL_CODES } = await import('../src/countries.js');
+  const s = createInitialState();
+  assert.equal(s.identity.contactCountry, 'PT');
+  assert.equal(phoneText('PT', '912 345 678'), '+351 912 345 678');
+  assert.equal(phoneText('BR', '11 98765-4321'), '+55 11 98765-4321');
+  assert.equal(phoneText('PT', '+44 20 7946 0000'), '+44 20 7946 0000');
+  assert.equal(phoneText('PT', ''), '');
+  assert.ok(Object.keys(DIAL_CODES).length >= 240);
+  const list = countryList('pt-BR');
+  assert.equal(list.find((c) => c.iso === 'PT').name, 'Portugal');
+  assert.equal(list.find((c) => c.iso === 'PT').flag, '🇵🇹');
+});
