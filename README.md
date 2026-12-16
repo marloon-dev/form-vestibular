@@ -401,7 +401,7 @@ O comando de capturas precisa do `npm run dev` rodando e do Google Chrome instal
 ## Créditos
 
 - **Ficha de avaliação**: baseada na *Ficha de Avaliação Fisioterapêutica – Reabilitação Vestibular*.
-- **Ícone e marca**: desenho original, vetorizado nas cores do sistema.
+- **Ícone e marca**: desenho original do autor (labirinto do ouvido interno com setas de movimento), vetorizado nas cores do sistema.
 
 <div align="center">
 <br>
