@@ -43,7 +43,7 @@
   },
   "plugins": {
     "updater": {
-      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEYxNDc3Mzc0NjhBNjlGOTUKUldTVm42Wm9kSE5IOFdtNStVeEtVR2FtVlJzWk9TM0ppK1FzMjhoZUpPaVRmZ3FCQTZERVVsVWoK",
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IENCQkJGRjdFRDEyMTI5RkYKUldUL0tTSFJmdis3eTBYMVZhVTE1UlRMZm0wckIrNDN6U3hwVWZia1NhclhwR0VQd29icm80aUIK",
       "endpoints": [
         "https://github.com/marloon-dev/form-vestibular/releases/latest/download/latest.json"
       ],
