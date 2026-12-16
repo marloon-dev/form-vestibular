@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dev-dist/
+.env
+.DS_Store
+src-tauri/target/
+src-tauri/gen/
+
+# Chaves de assinatura nunca vão para o repositório
+*.p12
+*.jks
+*.keystore
