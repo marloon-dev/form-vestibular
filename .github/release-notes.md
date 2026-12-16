@@ -2,10 +2,10 @@
 
 Ficha de avaliação fisioterapêutica em reabilitação vestibular. As fichas ficam no **seu Google Drive**; o app não tem servidor.
 
-### Novidades da 1.0.0
-- Primeira versão: ficha em 9 etapas com as 13 seções da avaliação (queixa, história, sintomas, equilíbrio, testes posicionais, nistagmo, RVO, cervical, DHI, Berg, TUG, diagnóstico, plano e objetivos).
-- Impressão em A4 e exportação em PDF.
-- 30 idiomas, com suporte a árabe e hebraico.
+### Novidades da 1.0.1
+- **Ícone novo:** o labirinto do ouvido interno, com os três canais semicirculares, a cóclea em espiral e as setas de movimento, nas cores do app. Muda no celular, no computador e no navegador.
+
+A 1.0.0 trouxe a ficha em 9 etapas com as 13 seções da avaliação vestibular, impressão em A4, PDF e 30 idiomas.
 
 ### Qual baixar
 | Aparelho | Arquivo |
